@@ -5,6 +5,8 @@
 
 把代理转发留在 Cloudflare，把控制台、优选操作和订阅生成交给独立面板。内核 **37,806 字节**，较原完整版本减少约 92%。节点流量直接连接你自己的 Worker。
 
+[فارسی](./README.fa.md)
+
 **[打开面板](https://cfnew.xy.kg/) · [下载最新版](https://github.com/byJoey/cfnew/releases/latest) · [视频教程](https://www.youtube.com/watch?v=EfhHV62CuEU&t=2s) · [完整变量表](./docs/variables.md)**
 
 当前默认分支是 `core-only`。旧完整版保留在 [`main`](https://github.com/byJoey/cfnew/tree/main)，旧版发行是 [v3.1](https://github.com/byJoey/cfnew/releases/tag/v3.1)。独立面板源码在 [cfnew-panel](https://github.com/byJoey/cfnew-panel)。
