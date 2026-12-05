@@ -7,7 +7,7 @@
 
 [فارسی](./README.fa.md)
 
-**[打开面板](https://cfnew.xy.kg/) · [下载最新版](https://github.com/byJoey/cfnew/releases/latest) · [视频教程](https://www.youtube.com/watch?v=EfhHV62CuEU&t=2s) · [完整变量表](./docs/variables.md)**
+**[打开面板](https://cfnew.xy.kg/) · [下载最新版](https://github.com/byJoey/cfnew/releases/latest) · [视频教程](https://www.youtube.com/watch?v=8sbCEs_2X3g) · [完整变量表](./docs/variables.md)**
 
 当前默认分支是 `core-only`。旧完整版保留在 [`main`](https://github.com/byJoey/cfnew/tree/main)，旧版发行是 [v3.1](https://github.com/byJoey/cfnew/releases/tag/v3.1)。独立面板源码在 [cfnew-panel](https://github.com/byJoey/cfnew-panel)。
 
