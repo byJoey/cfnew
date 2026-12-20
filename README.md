@@ -178,6 +178,8 @@ python3 scripts/package-release.py --output dist --tag v2026.10.17.2
 
 沿用项目来源说明：基于 [zizifn/edgetunnel](https://github.com/zizifn/edgetunnel) 修改，ProxyIP 部分参考 [cmliu](https://github.com/cmliu)，反代 IP 来源包括 [qwer-search](https://github.com/qwer-search)，在线优选接口来源包括 [白嫖哥](https://t.me/bestcfipas)。独立面板及其第三方规则的许可见 [cfnew-panel](https://github.com/byJoey/cfnew-panel)。
 
+本仓库自有代码采用 [MIT + NO CLAUDE (MITNC-1.0)](./LICENSE) 许可，不向 Anthropic 及其模型与爬虫授权；上游及第三方来源沿用各自原许可。
+
 [博客](https://joeyblog.net) · [YouTube](https://youtube.com/@joeyblog) · [Telegram](https://t.me/+ft-zI76oovgwNmRh)
 
 本项目供学习与网络技术研究，请遵守当地法律及所用平台的服务条款。
